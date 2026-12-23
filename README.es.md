@@ -1,6 +1,6 @@
 # 🎯 Opus 5.6 en la Práctica
 
-[![Opus 5.6 en la Práctica: aprende a pedir con dirección](guia/assets/banner-es.jpg)](https://inematds.github.io/opus56-na-pratica/guia/es/)
+[![Opus 5.6 en la Práctica: aprende a pedir con dirección](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-opus56-na-pratica/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,15 +10,15 @@ Una guía y un kit gratuitos para quienes le piden páginas, pantallas y escenas
 
 ## 📖 Guía de uso
 
-Guía completa (página de inicio y pasos): **https://inematds.github.io/opus56-na-pratica/guia/es/**
+Guía completa (página de inicio y pasos): **https://linnoff88-dev.github.io/arckhe-opus56-na-pratica/guia/es/**
 
 ## Tres perspectivas
 
 | Perspectiva | Dónde | Para qué |
 |---|---|---|
-| **Roadmap (ruta)** | [la guía](https://inematds.github.io/opus56-na-pratica/guia/es/) | entender las tres maneras de pedir y cuándo usar cada una |
+| **Roadmap (ruta)** | [la guía](https://linnoff88-dev.github.io/arckhe-opus56-na-pratica/guia/es/) | entender las tres maneras de pedir y cuándo usar cada una |
 | **Playbook** | [PLAYBOOK.es.md](PLAYBOOK.es.md) | armar tu propia comparación, desde la solicitud hasta la galería |
-| **Kit** | este repositorio | la hoja de dirección, la prueba y la [galería](https://inematds.github.io/opus56-na-pratica/galeria/) |
+| **Kit** | este repositorio | la hoja de dirección, la prueba y la [galería](https://linnoff88-dev.github.io/arckhe-opus56-na-pratica/galeria/) |
 
 ## Para empezar, pega esta solicitud en Claude
 
@@ -26,7 +26,7 @@ Guía completa (página de inicio y pasos): **https://inematds.github.io/opus56-
 Quiero crear una página, pantalla o escena y quiero que se vea distinta de las demás. Antes de hacerla, ayúdame a definir la dirección. Pregúntame qué quiero crear y para quién. Después hazme estas seis preguntas, una por una, con dos ejemplos en cada una: 1) ¿a qué debería parecerse esto fuera de internet? 2) ¿cuál será el fondo y cuál será el único color de acento? 3) ¿qué verá primero la persona? 4) ¿cómo se distribuyen los elementos en la pantalla? 5) ¿cuál será la única acción o el único movimiento? 6) ¿qué me cansé de ver y quiero evitar? Reúne todo en un párrafo de hasta 90 palabras, muéstramelo y empieza solo cuando te diga que sí. No inventes precios, teléfonos, direcciones postales ni testimonios. Al final, revisa que el elemento principal aparezca, que se pueda leer todo y que el contenido quepa en la pantalla del celular. Si no puedes ver el resultado, dame una lista de lo que debo revisar.
 ```
 
-**¿Dónde descargo el kit?** El kit viene en una carpeta de archivos y se puede usar sin instalador. **https://github.com/inematds/opus56-na-pratica**
+**¿Dónde descargo el kit?** El kit viene en una carpeta de archivos y se puede usar sin instalador. **https://github.com/linnoff88-dev/arckhe-opus56-na-pratica**
 
 ## Qué medimos (22/12/2026)
 
@@ -49,7 +49,7 @@ Opus 5.6 terminó antes en las 18 comparaciones (32% menos de tiempo en total). 
 
 | # | Paso | Comando | Quién |
 |---|---|---|---|
-| 1 | Descargar el kit | `git clone https://github.com/inematds/opus56-na-pratica && cd opus56-na-pratica` | 🧠 |
+| 1 | Descargar el kit | `git clone https://github.com/linnoff88-dev/arckhe-opus56-na-pratica && cd opus56-na-pratica` | 🧠 |
 | 2 | Escribir la dirección | completar las seis líneas de [direcao.md](direcao.md) | 🧠 |
 | 3 | Hacer la solicitud | la solicitud + el párrafo de dirección | 🧠 |
 | 4 | Contar las llamadas de la prueba (opcional) | `python3 bancada/bancada.py --modelos claude-opus-5-5,claude-opus-5-6 --saida ~/teste-direcao --ensaio` | ⚙️ |
@@ -86,8 +86,8 @@ En la prueba, Claude solo tiene permisos para leer y escribir archivos y no abre
 | [Cómo hacer solicitudes a Opus 5.6](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6) | genera diseños visuales sencillos de forma predeterminada y sugiere la frase "Make visuals look better." para pedir un mejor acabado visual |
 | [Anuncio de Opus 5.6](https://www.anthropic.com/news/claude-opus-5-6) | fecha, precio y pruebas de la propia Anthropic |
 
-Proyecto de INEMA, sin vínculo con Anthropic.
+Proyecto de ARCKHÉ AI, sin vínculo con Anthropic.
 
 ---
 
-Gratis en [inema.club](https://inema.club), directamente en internet. Licencia MIT.
+Gratis en [arckhe](https://arckhe), directamente en internet. Licencia MIT.

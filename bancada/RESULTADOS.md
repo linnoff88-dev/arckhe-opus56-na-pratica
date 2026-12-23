@@ -53,4 +53,4 @@ O negrito do WhatsApp usa um asterisco. O Opus 5.5 escreveu com dois em 2 de 3 m
 
 ## Limites
 
-São poucas rodadas e só dois trabalhos. O mesmo nome de esforço não quer dizer a mesma quantidade de raciocínio nos dois modelos. O júri é uma IA, não um designer. As 36 páginas estão na [galeria](https://inematds.github.io/opus56-na-pratica/galeria/) para você julgar.
+São poucas rodadas e só dois trabalhos. O mesmo nome de esforço não quer dizer a mesma quantidade de raciocínio nos dois modelos. O júri é uma IA, não um designer. As 36 páginas estão na [galeria](https://linnoff88-dev.github.io/arckhe-opus56-na-pratica/galeria/) para você julgar.

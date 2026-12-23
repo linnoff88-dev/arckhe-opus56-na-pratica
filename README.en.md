@@ -1,6 +1,6 @@
 # 🎯 Opus 5.6 in Practice
 
-[![Opus 5.6 in Practice: learn to prompt with direction](guia/assets/banner-en.jpg)](https://inematds.github.io/opus56-na-pratica/guia/en/)
+[![Opus 5.6 in Practice: learn to prompt with direction](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-opus56-na-pratica/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,15 +10,15 @@ A free guide and kit for anyone who asks Claude to create pages, screens, or sce
 
 ## 📖 User guide
 
-The full guide, including the landing page and step-by-step instructions, is at **https://inematds.github.io/opus56-na-pratica/guia/en/**
+The full guide, including the landing page and step-by-step instructions, is at **https://linnoff88-dev.github.io/arckhe-opus56-na-pratica/guia/en/**
 
 ## Three views
 
 | View | Where | Purpose |
 |---|---|---|
-| **Roadmap (learning path)** | [the guide](https://inematds.github.io/opus56-na-pratica/guia/en/) | understand the three approaches and when to use each one |
+| **Roadmap (learning path)** | [the guide](https://linnoff88-dev.github.io/arckhe-opus56-na-pratica/guia/en/) | understand the three approaches and when to use each one |
 | **Playbook** | [PLAYBOOK.en.md](PLAYBOOK.en.md) | run your own comparison, from the prompt to the gallery |
-| **Kit** | this repository | the direction worksheet, the test, and the [gallery](https://inematds.github.io/opus56-na-pratica/galeria/) |
+| **Kit** | this repository | the direction worksheet, the test, and the [gallery](https://linnoff88-dev.github.io/arckhe-opus56-na-pratica/galeria/) |
 
 ## To get started, paste this prompt into Claude
 
@@ -26,7 +26,7 @@ The full guide, including the landing page and step-by-step instructions, is at 
 I want to create a page, screen, or scene that looks different from the rest. Before you make it, help me set the direction. Ask me what I want to create and who it is for. Then ask me these six questions, one at a time, with two examples for each: 1) What should this look like in the world outside the internet? 2) What should the background be, and what should the single accent color be? 3) What should people see first? 4) How should the elements be arranged on the screen? 5) What is the single action or movement? 6) What am I tired of seeing and want to avoid? Put it all together in a paragraph of up to 90 words, show it to me, and wait for my approval before you start. Do not make up prices, phone numbers, addresses, or testimonials. At the end, check that the main subject is visible, that everything is readable, and that it all fits on a phone screen. If you cannot view the result, give me a checklist of what to look for.
 ```
 
-**Where can I download the kit?** Download the folder of files from **https://github.com/inematds/opus56-na-pratica**. It requires no installer.
+**Where can I download the kit?** Download the folder of files from **https://github.com/linnoff88-dev/arckhe-opus56-na-pratica**. It requires no installer.
 
 ## What we measured (22/12/2026)
 
@@ -49,7 +49,7 @@ Opus 5.6 finished faster in all 18 comparisons (32% less time overall). One of i
 
 | # | Step | Command | Who |
 |---|---|---|---|
-| 1 | Download the kit | `git clone https://github.com/inematds/opus56-na-pratica && cd opus56-na-pratica` | 🧠 |
+| 1 | Download the kit | `git clone https://github.com/linnoff88-dev/arckhe-opus56-na-pratica && cd opus56-na-pratica` | 🧠 |
 | 2 | Write the direction | fill in the six lines in [direcao.md](direcao.md) | 🧠 |
 | 3 | Send the prompt | the prompt + the direction paragraph | 🧠 |
 | 4 | Count the test calls (optional) | `python3 bancada/bancada.py --modelos claude-opus-5-5,claude-opus-5-6 --saida ~/teste-direcao --ensaio` | ⚙️ |
@@ -86,8 +86,8 @@ The test gives Claude file read and write access only, so it cannot open the pag
 | [How to prompt Opus 5.6](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6) | uses simple visuals by default and suggests asking for more with the phrase "Make visuals look better." |
 | [Opus 5.6 announcement](https://www.anthropic.com/news/claude-opus-5-6) | release date, pricing, and Anthropic’s own tests |
 
-An independent INEMA project with no affiliation with Anthropic.
+An independent ARCKHÉ AI project with no affiliation with Anthropic.
 
 ---
 
-Free to use directly in your browser at [inema.club](https://inema.club). MIT License.
+Free to use directly in your browser at [arckhe](https://arckhe). MIT License.

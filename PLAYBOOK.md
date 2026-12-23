@@ -42,7 +42,7 @@ opus56-na-pratica/      o kit
 ### 4.1 Baixar e testar o kit · 🧠
 
 ```bash
-git clone https://github.com/inematds/opus56-na-pratica && cd opus56-na-pratica
+git clone https://github.com/linnoff88-dev/arckhe-opus56-na-pratica && cd opus56-na-pratica
 python3 -m unittest discover -s tests
 ```
 

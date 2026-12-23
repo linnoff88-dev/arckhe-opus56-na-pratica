@@ -1,6 +1,6 @@
 # 🎯 Opus 5.6 na prática
 
-[![Opus 5.6 na prática: aprenda a pedir com direção](guia/assets/banner.jpg)](https://inematds.github.io/opus56-na-pratica/guia/)
+[![Opus 5.6 na prática: aprenda a pedir com direção](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-opus56-na-pratica/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,15 +10,15 @@ Um guia e um kit gratuitos para quem pede páginas, telas e cenas ao Claude e qu
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/opus56-na-pratica/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-opus56-na-pratica/guia/**
 
 ## Três visões
 
 | Visão | Onde | Para quê |
 |---|---|---|
-| **Roadmap (trilha)** | [o guia](https://inematds.github.io/opus56-na-pratica/guia/) | entender os três jeitos e quando usar cada um |
+| **Roadmap (trilha)** | [o guia](https://linnoff88-dev.github.io/arckhe-opus56-na-pratica/guia/) | entender os três jeitos e quando usar cada um |
 | **Playbook** | [PLAYBOOK.md](PLAYBOOK.md) | montar a sua comparação, do pedido à galeria |
-| **Kit** | este repositório | a folha de direção, o teste e a [galeria](https://inematds.github.io/opus56-na-pratica/galeria/) |
+| **Kit** | este repositório | a folha de direção, o teste e a [galeria](https://linnoff88-dev.github.io/arckhe-opus56-na-pratica/galeria/) |
 
 ## Para começar: cole este pedido no Claude
 
@@ -26,7 +26,7 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/opus56-na-
 Quero criar uma página, tela ou cena, e quero que ela não pareça com as outras. Antes de fazer, me ajude a dar a direção. Pergunte o que eu quero criar e para quem. Depois faça estas seis perguntas, uma por vez, com dois exemplos em cada: 1) com o que isso deve parecer, fora da internet? 2) qual o fundo e qual a única cor de destaque? 3) o que a pessoa vê primeiro? 4) como as coisas se arrumam na tela? 5) qual é a única ação, ou o único movimento? 6) o que eu já cansei de ver e quero evitar? Junte tudo num parágrafo de até 90 palavras, me mostre e só comece depois do meu sim. Não invente preço, telefone, endereço nem depoimento. No fim, confira se o assunto principal aparece, se dá para ler tudo e se cabe na tela do celular; se você não consegue ver o resultado, me passe a lista do que eu devo olhar.
 ```
 
-**Onde baixar o kit?** Não há instalador, é uma pasta de arquivos: **https://github.com/inematds/opus56-na-pratica**
+**Onde baixar o kit?** Não há instalador, é uma pasta de arquivos: **https://github.com/linnoff88-dev/arckhe-opus56-na-pratica**
 
 ## O que medimos (22/12/2026)
 
@@ -49,7 +49,7 @@ Quem faz: 🧠 você, com a IA ao lado · ⚙️ script · 🤖 `claude -p` ou `
 
 | # | Passo | Comando | Quem |
 |---|---|---|---|
-| 1 | Baixar o kit | `git clone https://github.com/inematds/opus56-na-pratica && cd opus56-na-pratica` | 🧠 |
+| 1 | Baixar o kit | `git clone https://github.com/linnoff88-dev/arckhe-opus56-na-pratica && cd opus56-na-pratica` | 🧠 |
 | 2 | Escrever a direção | preencher as seis linhas de [direcao.md](direcao.md) | 🧠 |
 | 3 | Pedir | o pedido + o parágrafo da direção | 🧠 |
 | 4 | Contar as chamadas do teste (opcional) | `python3 bancada/bancada.py --modelos claude-opus-5-5,claude-opus-5-6 --saida ~/teste-direcao --ensaio` | ⚙️ |
@@ -84,8 +84,8 @@ O teste chama o Claude só com leitura e escrita de arquivos: ele não abre a p�
 | [Como pedir ao Opus 5.6](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6) | faz o visual simples, a não ser que você peça mais; sugere a frase "Make visuals look better." |
 | [Anúncio do Opus 5.6](https://www.anthropic.com/news/claude-opus-5-6) | data, preço e testes da própria Anthropic |
 
-Projeto do INEMA, sem vínculo com a Anthropic.
+Projeto do ARCKHÉ AI, sem vínculo com a Anthropic.
 
 ---
 
-Grátis no [inema.club](https://inema.club), direto na internet. Licença MIT.
+Grátis no [arckhe](https://github.com/linnoff88-dev/arckhe-opus56-na-pratica), direto na internet. Licença MIT.
